@@ -1,73 +1,67 @@
-# Pit Wall F1 — Mercedes-AMG F1 Dashboard
+# Karthik's Pit Wall
 
-A premium, highly interactive F1 Dashboard built for the current Formula 1 season. Fully themed with the iconic Mercedes-AMG Petronas styling, featuring live telemetry indicators, constructor progress trackers, championship simulators, and hidden team secrets.
+Interactive Formula 1 dashboard styled after Mercedes-AMG Petronas, featuring live standings, constructor progression, championship simulations, tyre strategy modeling, and a hidden team archive terminal.
+
+**[Live Demo](https://karthik-pit-wall.vercel.app/)**
 
 ---
 
 ## Features
 
-### 1. Race Control & Standing Center
-* **Real-time Standings**: Comprehensive driver and constructor rankings fetched live from Jolpica/Ergast API, complete with custom team branding and 3D hover effects.
-* **Constructor Progression**: Dynamic visual representation of team points tracking across the current season.
-* **Next Race Countdown**: Precise lights-out tracker with automated session state transition mechanics.
+### Race Control & Standings
+- **Live Standings:** Driver and constructor rankings fetched from the Jolpica/Ergast API with team branding and hover states.
+- **Constructor Progression:** Visual tracking of team points across the season.
+- **Next Race Countdown:** Lights-out timer with automated session state transitions.
 
-### 2. The Strategy Room
-* **Champion Predictor**: Simulate mathematical probabilities and point distribution to predict the driver's championship resolution.
-* **Teammate Battles**: Head-to-head performance grids showcasing qualifying and race differentials between teammates.
-* **Tyre Strategy & Degradation Simulator**: Interactive tool to model tyre compounds (Soft, Medium, Hard) and trace lap-time drop-off.
-* **Overtaking & Specialization Indices**: Dynamic metrics displaying driver overtake statistics and track-type specializations (Street circuits vs. High-speed temples).
+### The Strategy Room
+- **Champion Predictor:** Simulates point distributions and championship probabilities.
+- **Teammate Battles:** Head-to-head qualifying and race differentials between teammates.
+- **Tyre Strategy & Degradation Simulator:** Models Soft, Medium, and Hard compounds and traces lap-time drop-off.
+- **Overtaking & Specialization Indices:** Compares driver overtake stats and track-type performance (street vs. high-speed circuits).
 
-### 3. Classified Archives (Easter Egg Hunt)
-For those willing to search deeper, the Pit Wall contains a classified terminal easter egg:
-1. Scroll down to the page footer and locate the dim `🔒 Classified` lock badge.
-2. Click it to initiate a **Level 1 Encryption Decryption Riddle** related to the Scuderia vs. Silver Arrows rivalry.
-3. Answer the riddle correctly to gain clearance.
-4. Once cleared, click the new glowing elements to unlock the **Classified Records** terminal featuring custom greetings from the team drivers.
+### Classified Archives (Easter Egg)
+1. Scroll to the footer and click the dim `Classified` lock badge.
+2. Solve the Level 1 decryption riddle on the Scuderia vs. Silver Arrows rivalry.
+3. Follow the unlocked elements to open the **Classified Records** terminal.
 
 ---
 
-##  Tech Stack
+## Tech Stack
 
-* **Framework**: React 18, TypeScript, Vite
-* **Routing**: `wouter` (lightweight routing)
-* **Data Fetching & Caching**: TanStack Query (`@tanstack/react-query`)
-* **Styling**: Modern CSS Tokens with CSS Variables (Light/Dark mode responsive)
-* **Hosting & Analytics**: Vercel & Vercel Web Analytics
-* **Code Quality**: SonarCloud CI Pipeline integrations
+- **Framework:** React 18, TypeScript, Vite
+- **Routing:** `wouter`
+- **Data Fetching & Caching:** TanStack Query (`@tanstack/react-query`)
+- **Styling:** CSS design tokens with CSS variables (light & dark mode)
+- **Hosting & Analytics:** Vercel & Vercel Web Analytics
+- **Code Quality:** SonarCloud CI
 
 ---
 
-##  Getting Started
+## Getting Started
 
 ### Prerequisites
-Make sure you have **Node.js (v18+)** and **npm** installed on your system.
+- Node.js 18+
+- npm
 
-### Local Installation
+### Local Setup
 
-1. **Clone the Repository**:
-   ```bash
-   git clone https://github.com/Karthik99880/Karthik-s-Pit-Wall.git
-   cd Karthik-s-Pit-Wall
-   ```
+```bash
+git clone https://github.com/Karthik99880/Karthik-s-Pit-Wall.git
+cd Karthik-s-Pit-Wall
+npm install
+npm run dev
+```
 
-2. **Install Dependencies**:
-   ```bash
-   npm install
-   ```
+Open the local URL printed by Vite (usually `http://localhost:5173`).
 
-3. **Launch the Development Server**:
-   ```bash
-   npm run dev
-   ```
-   Open your browser and navigate to the local URL (usually `http://localhost:5173`).
+### Production Build
 
-4. **Production Build**:
-   ```bash
-   npm run build
-   ```
+```bash
+npm run build
+```
 
 ---
 
 ## License
 
-This project is open-source and built for F1 fans and developers. Enjoy the race weekend!
+Open-source project built for F1 fans and developers.
