@@ -123,6 +123,9 @@ export default function Footer() {
           PETRONAS F1 Team or any other team. F1, FORMULA 1 and related marks, and all team
           names and logos, are trademarks of their respective owners. Data from the
           community Jolpica/Ergast and OpenF1 APIs.{' '}
+          This version is by{' '}
+          <a href="https://karthikbachu.vercel.app/work/pit-wall" style={{ color: 'var(--ink-2)', textDecoration: 'underline' }}>Karthik Bachu</a>,
+          based on the original Pit Wall by Anirudh Goel.{' '}
           <Link href="/legal" style={{ color: 'var(--ink-2)', textDecoration: 'underline' }}>Privacy &amp; Terms</Link>
         </p>
       </div>

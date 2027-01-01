@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://pit-wall-hq.vercel.app/sitemap.xml
+Sitemap: https://karthik-pit-wall.vercel.app/sitemap.xml

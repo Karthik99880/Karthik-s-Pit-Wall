@@ -2,7 +2,9 @@
 
 Interactive Formula 1 dashboard styled after Mercedes-AMG Petronas, featuring live standings, constructor progression, championship simulations, tyre strategy modeling, and a hidden team archive terminal.
 
-**[Live Demo](https://karthik-pit-wall.vercel.app/)**
+**[Live Demo](https://karthik-pit-wall.vercel.app/)** · **[How it works](https://karthikbachu.vercel.app/work/pit-wall)**
+
+Based on the original Pit Wall by Anirudh Goel. This is my own version of it.
 
 ---
 
